@@ -1,0 +1,187 @@
+* {
+    margin: auto;
+    padding: 0px;
+    border-radius: 0.3em;
+}
+
+th {
+    width: 30px;
+    height: 30px;
+    border: solid black 1px;
+}
+
+#red {
+    border: solid red 30px;
+}
+
+#green {
+    border: solid rgb(57, 223, 6) 30px;
+}
+
+#blue {
+    border: solid blue 30px;
+}
+
+#yellow {
+    border: solid #d0ef05 30px;
+}
+
+.red {
+    background-color: red;
+}
+
+.blue {
+    background-color: blue;
+}
+
+.green {
+    background-color: rgb(4, 199, 4);
+}
+
+.yellow {
+    background-color: #d0ef05;
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    left: 455px;
+    top: 120px;
+    ;
+}
+
+#aa {
+    background-color: rgb(0, 198, 165);
+}
+
+.as {
+    border: solid red 5px;
+    border-radius: 1.0em;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+}
+
+#asd {
+    position: absolute;
+    left: 450px;
+    bottom: 450px;
+}
+
+#asd2 {
+    position: absolute;
+    left: 370px;
+    bottom: 450px;
+}
+
+#asd3 {
+    position: absolute;
+    left: 370px;
+    bottom: 389px;
+}
+
+#asd4 {
+    position: absolute;
+    left: 450px;
+    bottom: 389px;
+}
+
+.ad {
+    border: solid rgb(48, 223, 9) 5px;
+    border-radius: 1.0em;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+}
+
+#azd {
+    position: absolute;
+    left: 740px;
+    bottom: 450px;
+}
+
+#azd2 {
+    position: absolute;
+    left: 670px;
+    bottom: 450px;
+}
+
+#azd3 {
+    position: absolute;
+    left: 670px;
+    bottom: 389px;
+}
+
+#azd4 {
+    position: absolute;
+    left: 740px;
+    bottom: 389px;
+}
+
+.a2 {
+    border: solid rgb(0, 37, 159) 5px;
+    border-radius: 1.0em;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+}
+
+#axd {
+    position: absolute;
+    left: 450px;
+    bottom: 95px;
+}
+
+#axd2 {
+    position: absolute;
+    left: 370px;
+    bottom: 160px;
+}
+
+#axd3 {
+    position: absolute;
+    left: 370px;
+    bottom: 95px;
+}
+
+#axd4 {
+    position: absolute;
+    left: 450px;
+    bottom: 160px;
+}
+
+.a3 {
+    border: solid rgb(191, 225, 0) 5px;
+    border-radius: 1.0em;
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+}
+
+#aad {
+    position: absolute;
+    left: 740px;
+    bottom: 160px;
+}
+
+#aad2 {
+    position: absolute;
+    left: 740px;
+    bottom: 85px;
+}
+
+#aad3 {
+    position: absolute;
+    left: 670px;
+    bottom: 160px;
+}
+ 
+#aad4 {
+    position: absolute;
+    left: 670px;
+    bottom: 85px;
+}
+.qq{background:linear-gradient(#cb44b5);}
+#aaa{background: black;position:sticky; color: white;}
+body{background: whitesmoke;}
